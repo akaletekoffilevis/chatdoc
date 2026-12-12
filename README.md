@@ -108,3 +108,6 @@ npm run build # vérification de syntaxe
 - Webhook Stripe branché sur un vrai compte (test mode).
 - OCR PDF multi-pages parallélisé.
 - Reset de mot de passe par email.
+## Licence
+
+DistribuÃ© sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
